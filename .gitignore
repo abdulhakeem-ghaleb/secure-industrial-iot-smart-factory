@@ -1,0 +1,13 @@
+# Local project diagnostics and private credentials
+private_diagnostics/
+Provisional/
+Updated_V25_Save/
+*Syslog_Test.pkt
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+*.bak
+~$*
